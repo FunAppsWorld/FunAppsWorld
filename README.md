@@ -16,3 +16,6 @@ Solve a melody by ear. Send a friend a music-box tune. Find a call time that giv
 ## Find your next app
 
 [**Browse all 49 apps with U.S. and Canadian links**](https://github.com/FunAppsWorld/FunAppsWorld/blob/main/APP-DIRECTORY.md) · [Apple developer page](https://apps.apple.com/us/developer/james-gray/id6787461080) · [Browser tool source](https://github.com/FunAppsWorld/pocket-field-tools)
+
+
+[Alternate browser edition](https://headless-vewgdsetogj-simpletonfacts-140e.wix-site-host.com/) · [Download the offline release](https://github.com/FunAppsWorld/pocket-field-tools/releases/tag/v1.0.0) · [Family call schedules and parking guides](https://beforeyougohla.blogspot.com/)
