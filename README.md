@@ -13,6 +13,16 @@ Solve a melody by ear. Send a friend a music-box tune. Find a call time that giv
 | [**Rotating family call time planner**](https://funappsworld.github.io/pocket-field-tools/rotating-family-call-planner.html) · Plan four weekly calls between two cities. Take turns getting the time you prefer. | <img alt="" width="30" height="30" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/a4/42/9ea44289-21d7-812b-6eb9-e678a86058d1/Placeholder.mill/200x200Icon.ApSiOS01-75.webp"> [Blip](https://apps.apple.com/us/app/blip-family-time-zone-clock/id6830901901?pt=129123876&ct=fw-gh-profile&mt=8) |
 | [**Parking meter vs. flat rate calculator**](https://funappsworld.github.io/pocket-field-tools/parking-meter-vs-flat-rate-calculator.html) · A cheap first hour can become an expensive afternoon. Compare your stay and find the first minute the flat rate wins. | <img alt="" width="30" height="30" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/d1/7b/b1d17bc2-ab5d-1c92-7cc6-9357790f4b4e/Placeholder.mill/200x200Icon.ApSiOS01-75.webp"> [AheadSignal](https://apps.apple.com/us/app/aheadsignal-parking-timer/id6830919010?pt=129123876&ct=fw-gh-profile&mt=8) |
 
+## Solve a specific problem
+
+- [Appointment Buffer Time Calculator](https://funappsworld.github.io/pocket-field-tools/appointment-buffer-time-calculator.html) — How many clients fit before lunch?
+- [Minimum Service Call Price Calculator](https://funappsworld.github.io/pocket-field-tools/minimum-service-call-price-calculator.html) — The job takes 30 minutes. The trip doesn’t.
+- [Water Bottle Refills Left Calculator](https://funappsworld.github.io/pocket-field-tools/water-bottle-refills-left-calculator.html) — Is the water in your bottle enough?
+- [Bible Reading Plan Catch-Up Calendar](https://funappsworld.github.io/pocket-field-tools/bible-reading-plan-catch-up-calendar.html) — Missed a week? Keep your place.
+- [Sunset Photo Leave-By Calculator](https://funappsworld.github.io/pocket-field-tools/sunset-photo-leave-by-calculator.html) — Be set up before the light changes.
+- [4×4 Number Path Puzzle](https://funappsworld.github.io/pocket-field-tools/number-path-4x4-puzzle.html) — Four clues. One route through.
+- [Rotisserie Chicken Dinner Idea Picker](https://funappsworld.github.io/pocket-field-tools/rotisserie-chicken-dinner-idea-picker.html) — Half a chicken. Dinner’s still undecided.
+
 ## Find your next app
 
 [**Browse all 49 apps with U.S. and Canadian links**](https://github.com/FunAppsWorld/FunAppsWorld/blob/main/APP-DIRECTORY.md) · [Apple developer page](https://apps.apple.com/us/developer/james-gray/id6787461080) · [Browser tool source](https://github.com/FunAppsWorld/pocket-field-tools)
