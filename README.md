@@ -30,6 +30,10 @@ Solve a melody by ear. Send a friend a music-box tune. Find a call time that giv
 - [What fraction fits between 3/5 and 5/8?](https://funappsworld.github.io/pocket-field-tools/workbench/find-a-fraction-between-two-fractions.html?via=studio)
 - [Build a shortlist to send someone](https://funappsworld.github.io/pocket-field-tools/apps.html#shortlist) · [Start with a Bible study group](https://funappsworld.github.io/pocket-field-tools/apps.html?list=6794772046,6820304462,6826941663#shortlist)
 
+## Take a question to your group
+
+[Play all 49 One Detail questions](https://funappsworld.github.io/pocket-field-tools/one-detail/?via=studio), [catch the corrected meeting time](https://funappsworld.github.io/pocket-field-tools/one-detail/active-listening-and-evidence.html?via=studio#q-6824098747), or [try the gate that turns once](https://funappsworld.github.io/pocket-field-tools/one-detail/number-and-logic-puzzles.html?via=studio#q-6819705249). [Download the eight offline sets and Moodle question banks](https://funappsworld.github.io/pocket-field-tools/one-detail/one-detail-group-kit.zip) for a classroom or small group.
+
 ## Find your next app
 
 [**Browse all 49 apps with U.S. and Canadian links**](https://github.com/FunAppsWorld/FunAppsWorld/blob/main/APP-DIRECTORY.md) · [Apple developer page](https://apps.apple.com/us/developer/james-gray/id6787461080) · [Browser tool source](https://github.com/FunAppsWorld/pocket-field-tools)
