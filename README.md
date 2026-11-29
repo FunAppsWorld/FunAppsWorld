@@ -23,6 +23,13 @@ Solve a melody by ear. Send a friend a music-box tune. Find a call time that giv
 - [4×4 Number Path Puzzle](https://funappsworld.github.io/pocket-field-tools/number-path-4x4-puzzle.html) — Four clues. One route through.
 - [Rotisserie Chicken Dinner Idea Picker](https://funappsworld.github.io/pocket-field-tools/rotisserie-chicken-dinner-idea-picker.html) — Half a chicken. Dinner’s still undecided.
 
+## Try a lesson or compare a job
+
+- [What does 10% off cost in extra jobs?](https://funappsworld.github.io/pocket-field-tools/workbench/discount-gross-profit-calculator.html?via=studio)
+- [How many group seats replace one private lesson?](https://funappsworld.github.io/pocket-field-tools/workbench/group-class-vs-private-lesson-calculator.html?via=studio)
+- [What fraction fits between 3/5 and 5/8?](https://funappsworld.github.io/pocket-field-tools/workbench/find-a-fraction-between-two-fractions.html?via=studio)
+- [Build a shortlist to send someone](https://funappsworld.github.io/pocket-field-tools/apps.html#shortlist) · [Start with a Bible study group](https://funappsworld.github.io/pocket-field-tools/apps.html?list=6794772046,6820304462,6826941663#shortlist)
+
 ## Find your next app
 
 [**Browse all 49 apps with U.S. and Canadian links**](https://github.com/FunAppsWorld/FunAppsWorld/blob/main/APP-DIRECTORY.md) · [Apple developer page](https://apps.apple.com/us/developer/james-gray/id6787461080) · [Browser tool source](https://github.com/FunAppsWorld/pocket-field-tools)
