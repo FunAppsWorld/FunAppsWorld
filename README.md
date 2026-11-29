@@ -59,6 +59,8 @@ Try one before you save the week. [Rebuild a paid shift](https://funappsworld.gi
 
 ## Find your next app
 
+[Search 200 Everyday Rehearsals](https://funappsworld.github.io/pocket-field-tools/rehearsals/?via=profile) for an editable draft, a checklist or a short decision. [Bring a topic set to your class](https://funappsworld.github.io/pocket-field-tools/rehearsals/teaching.html?via=profile).
+
 Leaving Wi-Fi soon? [Build a download list that fits your time and data](https://funappsworld.github.io/pocket-field-tools/before-offline/). Compare the offline features, account details, and accessibility settings described for each app.
 
 [**Browse all 49 apps with U.S. and Canadian links**](https://github.com/FunAppsWorld/FunAppsWorld/blob/main/APP-DIRECTORY.md) · [Apple developer page](https://apps.apple.com/us/developer/james-gray/id6787461080) · [Browser tool source](https://github.com/FunAppsWorld/pocket-field-tools)
