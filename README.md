@@ -10,6 +10,8 @@ Play six piano triads and [see if you can identify the inversion](https://funapp
 
 [Keep a folder of calculators and activities](https://funappsworld.github.io/pocket-field-tools/task-bookmarks/) for your next shift, class or game night. [Follow app releases](https://funappsworld.github.io/pocket-field-tools/release-desk/) by title or topic in an RSS reader.
 
+Play [Knew Your Pick](https://funappsworld.github.io/pocket-field-tools/knew-your-pick/?via=github) with a friend. Predict their answer, pass the phone and reveal both picks. For English practice, [listen to eight changes of plan](https://funappsworld.github.io/pocket-field-tools/changed-message/?via=github) or take the audio course into class.
+
 ## Solve a two-person puzzle
 
 One player has the departure time. The other has the platform change. [Play the station round](https://funappsworld.github.io/pocket-field-tools/half-the-clues/the-platform-correction.html?via=profile), [try the two-piece timecard](https://funappsworld.github.io/pocket-field-tools/half-the-clues/the-two-piece-timecard.html?via=profile), or [take a set to class](https://funappsworld.github.io/pocket-field-tools/half-the-clues/teaching-guide.html?via=profile).
