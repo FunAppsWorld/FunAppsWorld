@@ -4,6 +4,9 @@
 
 Solve a melody by ear. Send a friend a music-box tune. Find a call time that gives both households a turn. Try the browser tools below, then open the matching iPhone app.
 
+
+Play six piano triads and [see if you can identify the inversion](https://funappsworld.github.io/pocket-field-tools/piano-inversion-quiz/). At the grocery shelf, [compare two pack sizes against the exact amount your recipe needs](https://funappsworld.github.io/pocket-field-tools/grocery-pack-calculator/). The lowest bill and the smallest leftover can be two different baskets.
+
 ## Solve a two-person puzzle
 
 One player has the departure time. The other has the platform change. [Play the station round](https://funappsworld.github.io/pocket-field-tools/half-the-clues/the-platform-correction.html?via=profile), [try the two-piece timecard](https://funappsworld.github.io/pocket-field-tools/half-the-clues/the-two-piece-timecard.html?via=profile), or [take a set to class](https://funappsworld.github.io/pocket-field-tools/half-the-clues/teaching-guide.html?via=profile).
