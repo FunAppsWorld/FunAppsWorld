@@ -4,6 +4,10 @@
 
 Solve a melody by ear. Send a friend a music-box tune. Find a call time that gives both households a turn. Try the browser tools below, then open the matching iPhone app.
 
+## Put a five-minute activity on your calendar
+
+Try one before you save the week. [Rebuild a paid shift](https://funappsworld.github.io/pocket-field-tools/practice-calendar/admin.html?via=github#a6798048163), [count change at the kitchen table](https://funappsworld.github.io/pocket-field-tools/practice-calendar/learning.html?via=github#a6788619891), or [bring a listening question to a small group](https://funappsworld.github.io/pocket-field-tools/practice-calendar/reflect.html?via=github). [Choose from all seven calendars](https://funappsworld.github.io/pocket-field-tools/practice-calendar/?via=github).
+
 ## Try one in your browser
 
 | Try it | Take it to iPhone |
