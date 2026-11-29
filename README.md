@@ -34,6 +34,13 @@ Solve a melody by ear. Send a friend a music-box tune. Find a call time that giv
 
 [Play all 49 One Detail questions](https://funappsworld.github.io/pocket-field-tools/one-detail/?via=studio), [catch the corrected meeting time](https://funappsworld.github.io/pocket-field-tools/one-detail/active-listening-and-evidence.html?via=studio#q-6824098747), or [try the gate that turns once](https://funappsworld.github.io/pocket-field-tools/one-detail/number-and-logic-puzzles.html?via=studio#q-6819705249). [Download the eight offline sets and Moodle question banks](https://funappsworld.github.io/pocket-field-tools/one-detail/one-detail-group-kit.zip) for a classroom or small group.
 
+## Before you reply to a client or payroll
+
+- [A change order after a deposit](https://funappsworld.github.io/pocket-field-tools/decision-desk/change-order-balance-calculator.html?via=profile) — Find the revised balance and copy the client message.
+- [Three appointments when the first starts late](https://funappsworld.github.io/pocket-field-tools/decision-desk/appointment-running-late-schedule-calculator.html?via=profile) — See which later bookings can keep their time.
+- [Timesheet minutes vs. decimal pay-stub hours](https://funappsworld.github.io/pocket-field-tools/decision-desk/pay-stub-decimal-hours-discrepancy-calculator.html?via=profile) — Put any difference into a payroll question.
+- [Membership vs. drop-in visits](https://funappsworld.github.io/pocket-field-tools/decision-desk/membership-vs-drop-in-break-even-calculator.html?via=profile) — Find the first visit that saves money.
+
 ## Find your next app
 
 [**Browse all 49 apps with U.S. and Canadian links**](https://github.com/FunAppsWorld/FunAppsWorld/blob/main/APP-DIRECTORY.md) · [Apple developer page](https://apps.apple.com/us/developer/james-gray/id6787461080) · [Browser tool source](https://github.com/FunAppsWorld/pocket-field-tools)
