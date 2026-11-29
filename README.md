@@ -36,3 +36,9 @@ Solve a melody by ear. Send a friend a music-box tune. Find a call time that giv
 
 
 [Alternate browser edition](https://headless-vewgdsetogj-simpletonfacts-140e.wix-site-host.com/) · [Download the offline release](https://github.com/FunAppsWorld/pocket-field-tools/releases/tag/v1.0.0) · [Family call schedules and parking guides](https://beforeyougohla.blogspot.com/)
+
+## Price the next job or try a marble race
+
+A $420 cabinet repair with $96 in supplies leaves $43.20 an hour after 90 minutes of travel and cleanup are counted. [Check your own job](https://funappsworld.github.io/pocket-field-tools/fixed-price-job-hourly-rate-calculator.html) or [measure the appointments you recovered](https://funappsworld.github.io/pocket-field-tools/appointment-no-show-recovery-calculator.html).
+
+Which marble gets there first, the one on a straight rail or the one that takes a dip? [Choose a lane and run the experiment](https://funappsworld.github.io/pocket-field-tools/which-marble-wins-track-race.html). Each of the [49 iPhone apps](https://funappsworld.github.io/pocket-field-tools/apps.html) also has a one-minute example you can open in the directory.
