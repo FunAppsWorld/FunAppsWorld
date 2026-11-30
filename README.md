@@ -1,5 +1,7 @@
 ![Pocket Field Tools by Honest Little Apps](https://raw.githubusercontent.com/FunAppsWorld/FunAppsWorld/main/studio-banner.svg)
 
+[Open Pocket Diagram Studio](https://funappsworld.github.io/pocket-field-tools/diagram-studio/?via=profile) to edit 200 worked examples and export a PNG or SVG. [Browse the verified app directory](https://funappsworld.github.io/pocket-field-tools/diagram-studio/app-directory.html).
+
 # FunAppsWorld · Honest Little Apps
 
 Solve a melody by ear. Send a friend a music-box tune. Find a call time that gives both households a turn. Try the browser tools below, then open the matching iPhone app.
