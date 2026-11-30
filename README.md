@@ -4,6 +4,8 @@
 
 # FunAppsWorld · Honest Little Apps
 
+[What does an iPhone app actually cost?](https://funappsworld.github.io/pocket-field-tools/price-notebook/?via=github) Look up download prices and optional purchases in the U.S. and Canada. [Build an app budget basket](https://headless-bkhbfgubcdu-simpletonfacts-140e.wix-site-host.com/) to see the first charge and what a selection costs over time.
+
 ## Prix et langues · Precios e idiomas
 
 [Comparer les apps en français](https://funappsworld.github.io/pocket-field-tools/language-room/fr/?via=profile) · [Comparar apps en español](https://funappsworld.github.io/pocket-field-tools/language-room/es/?via=profile). See the interface language, a real screen, and the upfront price in your App Store before downloading.
