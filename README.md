@@ -4,6 +4,12 @@
 
 # FunAppsWorld · Honest Little Apps
 
+## Prix et langues · Precios e idiomas
+
+[Comparer les apps en français](https://funappsworld.github.io/pocket-field-tools/language-room/fr/?via=profile) · [Comparar apps en español](https://funappsworld.github.io/pocket-field-tools/language-room/es/?via=profile). See the interface language, a real screen, and the upfront price in your App Store before downloading.
+
+
+
 Solve a melody by ear. Send a friend a music-box tune. Find a call time that gives both households a turn. Try the browser tools below, then open the matching iPhone app.
 
 
