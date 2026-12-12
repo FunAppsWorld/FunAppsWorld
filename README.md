@@ -28,6 +28,8 @@ One player has the departure time. The other has the platform change. [Play the 
 
 ## Put a five-minute activity on your calendar
 
+**Before your first shift.** [Try a prayer for day one at a new job](https://funappsworld.github.io/pocket-field-tools/prayer-before-work.html?via=profile#new), then put five short readings on your calendar. Choose weekdays or five days in a row. The web guide is free.
+
 Try one before you save the week. [Rebuild a paid shift](https://funappsworld.github.io/pocket-field-tools/practice-calendar/admin.html?via=github#a6798048163), [count change at the kitchen table](https://funappsworld.github.io/pocket-field-tools/practice-calendar/learning.html?via=github#a6788619891), or [bring a listening question to a small group](https://funappsworld.github.io/pocket-field-tools/practice-calendar/reflect.html?via=github). [Choose from all seven calendars](https://funappsworld.github.io/pocket-field-tools/practice-calendar/?via=github).
 
 ## Try one in your browser
