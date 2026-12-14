@@ -62,6 +62,10 @@ Try one before you save the week. [Rebuild a paid shift](https://funappsworld.gi
 
 ## Take a question to your group
 
+**If you wrote “help someone” on Sunday, who’s getting dinner on Tuesday?** Read James 2:15–16. Finish this sentence before you leave the table. “By ___, I’ll ask ___ whether ___ would help.” Give the other person room to say no.
+
+[Turn one sermon note into a midweek reminder](https://funappsworld.github.io/pocket-field-tools/sermon-note-follow-up.html?via=notes-path) or [get free Sermon Notes in FORGED: Daily Bible for Men](https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgNotesPath&mt=8) on iPhone or iPad. No account needed. The separate 90-day devotional includes Day 1 free. Days 2–90 require Premium.
+
 [Play all 49 One Detail questions](https://funappsworld.github.io/pocket-field-tools/one-detail/?via=studio), [catch the corrected meeting time](https://funappsworld.github.io/pocket-field-tools/one-detail/active-listening-and-evidence.html?via=studio#q-6824098747), or [try the gate that turns once](https://funappsworld.github.io/pocket-field-tools/one-detail/number-and-logic-puzzles.html?via=studio#q-6819705249). [Download the eight offline sets and Moodle question banks](https://funappsworld.github.io/pocket-field-tools/one-detail/one-detail-group-kit.zip) for a classroom or small group.
 
 ## Before you reply to a client or payroll
