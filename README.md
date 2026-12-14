@@ -26,6 +26,8 @@ Play [Knew Your Pick](https://funappsworld.github.io/pocket-field-tools/knew-you
 
 One player has the departure time. The other has the platform change. [Play the station round](https://funappsworld.github.io/pocket-field-tools/half-the-clues/the-platform-correction.html?via=profile), [try the two-piece timecard](https://funappsworld.github.io/pocket-field-tools/half-the-clues/the-two-piece-timecard.html?via=profile), or [take a set to class](https://funappsworld.github.io/pocket-field-tools/half-the-clues/teaching-guide.html?via=profile).
 
+**Can you follow one marble through eight swaps?** [Watch the 23-second puzzle](https://www.youtube.com/watch?v=rQA_SEEQjuo), then [play a fresh round](https://funappsworld.github.io/pocket-field-tools/armor-of-god/marbles.html?via=partner). For a Bible study, [get the clip, captions and no-motion version](https://funappsworld.github.io/pocket-field-tools/armor-of-god/group-kit.html?via=partner) or [give two readers different halves of an Ephesians 6 question](https://funappsworld.github.io/pocket-field-tools/armor-of-god/two-readers.html?via=partner).
+
 ## Put a five-minute activity on your calendar
 
 **Before your first shift.** [Try a prayer for day one at a new job](https://funappsworld.github.io/pocket-field-tools/prayer-before-work.html?via=profile#new), then put five short readings on your calendar. Choose weekdays or five days in a row. The web guide is free.
