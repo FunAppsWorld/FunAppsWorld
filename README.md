@@ -26,6 +26,8 @@ Play [Knew Your Pick](https://funappsworld.github.io/pocket-field-tools/knew-you
 
 One player has the departure time. The other has the platform change. [Play the station round](https://funappsworld.github.io/pocket-field-tools/half-the-clues/the-platform-correction.html?via=profile), [try the two-piece timecard](https://funappsworld.github.io/pocket-field-tools/half-the-clues/the-two-piece-timecard.html?via=profile), or [take a set to class](https://funappsworld.github.io/pocket-field-tools/half-the-clues/teaching-guide.html?via=profile).
 
+**Can you solve the Christmas star before someone asks for a hint?** [Play the free seven-by-seven puzzle](https://funappsworld.github.io/pocket-field-tools/hidden-signs/star-bible-nonogram.html), then compare the visitors’ clue with the teachers’ answer in Matthew 2. [Put a rotating puzzle on your church website](https://funappsworld.github.io/pocket-field-tools/hidden-signs/creators.html#embed) or [start Day 1 of FORGED on iPhone or iPad](https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgStarProfile&mt=8). Day 1 is free. Days 2–90 require Premium.
+
 **Can you follow one marble through eight swaps?** [Watch the 23-second puzzle](https://www.youtube.com/watch?v=rQA_SEEQjuo), then [play a fresh round](https://funappsworld.github.io/pocket-field-tools/armor-of-god/marbles.html?via=partner). For a Bible study, [get the clip, captions and no-motion version](https://funappsworld.github.io/pocket-field-tools/armor-of-god/group-kit.html?via=partner) or [give two readers different halves of an Ephesians 6 question](https://funappsworld.github.io/pocket-field-tools/armor-of-god/two-readers.html?via=partner).
 
 ## Put a five-minute activity on your calendar
