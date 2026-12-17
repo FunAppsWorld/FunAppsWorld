@@ -70,6 +70,8 @@ Try one before you save the week. [Rebuild a paid shift](https://funappsworld.gi
 
 ## Take a question to your group
 
+**After Home Alone, who took the bigger risk in the church?** [Vote with someone before the credits end](https://funappsworld.github.io/pocket-field-tools/credits-roll/home-alone.html?src=site) or [print the 18 free film cards](https://funappsworld.github.io/pocket-field-tools/credits-roll/FORGED-Christmas-Movie-Cards.pdf) for your group. Each pairs a Christmas movie with one Bible reading and a next-day challenge.
+
 **If you wrote “help someone” on Sunday, who’s getting dinner on Tuesday?** Read James 2:15–16. Finish this sentence before you leave the table. “By ___, I’ll ask ___ whether ___ would help.” Give the other person room to say no.
 
 [Turn one sermon note into a midweek reminder](https://funappsworld.github.io/pocket-field-tools/sermon-note-follow-up.html?via=notes-path) or [get free Sermon Notes in FORGED: Daily Bible for Men](https://apps.apple.com/app/id6794772046?pt=129123876&ct=fgNotesPath&mt=8) on iPhone or iPad. No account needed. The separate 90-day devotional includes Day 1 free. Days 2–90 require Premium.
